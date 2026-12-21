@@ -14,35 +14,25 @@
 ###   ●	Dependencies: Microsoft .Net 2.0 framework
 ###   ●	Mini Drafter.
 ###   ●	Geometry instruments.
+### Procedure
 
-## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/590ca17d-5a31-427c-816d-975478542bcd)
-
-
-## Velocity diagram
-###  Scale: 10 m/s = 100 mm (say) 
-###  1. The fixed point C appears as a stationary point in the velocity diagram 
-###  2. Draw the vector bc of length 100 mm, perpendicular to the crank CB from the configuration diagram 
-###  3. At b, draw a projection line perpendicular to AB from the configuration diagram 
-###  4. Draw a horizontal at c, meeting the projection from b at a. join ca to complete the velocity diagram.
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/23ca1772-5a92-4b8b-a8bc-e149da33d297)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/d1412f9a-dcab-4433-a9a5-b5d6d19257b9)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/b703f1f3-def1-4fd9-a9da-6b5c4d57b632)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/188cba1a-fe54-4549-a6e5-3bb6b8d7b120)
-
+Download and open MechAnalyzer.
+Select Slider-crank from the list of mechanisms.
+Enter the crank length, connecting rod length and offset (zero for an in-line mechanism).
+Enter the input crank angle and angular velocity.
+Click Update to build the mechanism with these values.
+Click FKin (forward kinematics) to run the analysis.
+Play the animation and observe the rotation of the crank and the reciprocation of the slider.
+Open the graph plot section.
+Plot the slider's linear displacement, velocity and acceleration against time or crank angle.
+Plot the connecting rod's angular displacement, velocity and acceleration.
+Note the values at the required crank positions and save screenshots of the mechanism and graphs.
 ## Output
+<img width="1042" height="692" alt="image" src="https://github.com/user-attachments/assets/f2c612dd-f156-4130-9df9-856e150a837b" />
+<img width="1040" height="386" alt="image" src="https://github.com/user-attachments/assets/e99e01b3-d64d-4035-9f12-19143bbeae23" />
+
+
+
 
 
 ### Name: Sharvajith M
